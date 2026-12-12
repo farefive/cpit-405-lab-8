@@ -1,0 +1,103 @@
+/* General page settings */
+body {
+  background-color: #F5F6F7;
+  color: #000000;
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container for main content */
+.container {
+  background-color: #ffffff;
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+/* Form elements */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input[type="text"] {
+  padding: 0.8rem;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+}
+
+/* Button styling */
+.btn {
+  padding: 0.8rem;
+  background-color: #3b82f6; /* Light blue button */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+}
+
+/* Short URL Display */
+#shortURL {
+  margin-top: 1rem;
+}
+/* Navbar Styling */
+nav ul {
+  list-style: none; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 1rem 0;
+  background-color: #805354; 
+}
+
+nav ul li {
+  display: inline;
+  background-color: #C19595;
+}
+
+nav ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* About Page Styling */
+.about-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.about-container h1 {
+  font-size: 2rem;
+  color: #000000;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  color: #000000;
+  line-height: 1.6;
+}
